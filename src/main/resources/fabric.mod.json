@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "pinkselector",
+  "version": "${version}",
+  "name": "Pink Selector",
+  "description": "Client-side item texture selector GUI opened with P.",
+  "authors": ["OpenAI"],
+  "environment": "client",
+  "entrypoints": { "client": ["ru.pinkselector.PinkSelectorClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
